@@ -40,7 +40,7 @@
     "@babel/plugin-transform-runtime": "^7.29.7",
     "@babel/preset-env": "^7.29.7",
     "@babel/preset-flow": "^7.29.7",
-    "babel-jest": "^30.4.1",
+    "babel-jest": "^30.5.2",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-prettier": "^9.1.0",
@@ -50,7 +50,7 @@
     "flow-bin": "^0.317.0",
     "flow-copy-source": "^2.0.6",
     "husky": "^9.1.7",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "lint-staged": "^17.0.7",
     "prettier": "^3.8.3",
     "regenerator-runtime": "^0.14.1"
